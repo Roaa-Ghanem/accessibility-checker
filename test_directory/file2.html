@@ -1,0 +1,32 @@
+<!-- tests/test_basic.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Page for Accessibility Scanner</title>
+</head>
+<body>
+    <h1>Main Heading</h1>
+    <h3>Skipped heading level</h3> <!-- Should trigger heading-skip -->
+    
+    <!-- Images -->
+    <img src="good-image.jpg" alt="A beautiful landscape with mountains">
+    <img src="bad-image.jpg"> <!-- Should trigger image-missing-alt -->
+    <img src="decorative.jpg" alt="" role="presentation">
+    <img src="confusing-image.jpg" alt=""> <!-- Should trigger image-empty-alt -->
+    
+    <!-- Forms -->
+    <form>
+        <input type="text" id="good-input">
+        <label for="good-input">Good Label</label>
+        
+        <input type="text" id="bad-input"> <!-- Missing label -->
+        
+        <label>
+            <input type="checkbox"> Wrapped label <!-- This is OK -->
+        </label>
+        
+        <input type="text" name="no-id"> <!-- No ID and no wrapping label -->
+    </form>
+</body>
+</html>

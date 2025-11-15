@@ -1,0 +1,23 @@
+rules:
+  enabled:
+    images: true
+    headings: true
+    forms: true
+    language: true
+    links: true
+    buttons: true
+    tables: false
+    viewport: true
+    contrast: true
+  severity:
+    image-missing-alt: high
+    link-non-descriptive: low
+    button-generic: low
+
+scan:
+  timeout: 45
+  max_pages: 50
+
+output:
+  default_format: console
+  show_passed_checks: true

@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "tool": "Accessibility Auto-Checker",
+    "version": "0.1.0",
+    "timestamp": "2025-10-04T21:19:54.790365",
+    "target": "tests/test_enhanced.html",
+    "scan_duration": "N/A"
+  },
+  "summary": {
+    "total_issues": 13,
+    "by_severity": {
+      "high": 5,
+      "medium": 8,
+      "low": 0
+    },
+    "errors": 0
+  },
+  "issues": [
+    {
+      "type": "error",
+      "rule": "image-missing-alt",
+      "element": {
+        "tag": "img",
+        "attributes": {
+          "src": "image2.jpg"
+        },
+        "snippet": "<img src=\"image2.jpg\"/>",
+        "text_content": null
+      },
+      "message": "Image missing alt text",
+      "fix": "Add descriptive alt text: <img alt=\"description of what the image shows\">",
+      "severity": "high",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "warning",
+      "rule": "multiple-h1-tags",
+      "element": {
+        "tag": "h1",
+        "attributes": {},
+        "snippet": "<h1>First Heading</h1>",
+        "text_content": "First Heading"
+      },
+      "message": "Found 2 h1 tags, should have only one",
+      "fix": "Use only one h1 tag per page for main content",
+      "severity": "medium",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "warning",
+      "rule": "heading-skip",
+      "element": {
+        "tag": "h3",
+        "attributes": {},
+        "snippet": "<h3>Skipped Heading</h3>",
+        "text_content": "Skipped Heading"
+      },
+      "message": "Heading jump from h1 to h3",
+      "fix": "Maintain proper heading hierarchy without skipping levels",
+      "severity": "medium",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "error",
+      "rule": "input-missing-label",
+      "element": {
+        "tag": "input",
+        "attributes": {
+          "type": "text",
+          "id": "bad-input"
+        },
+        "snippet": "<input id=\"bad-input\" type=\"text\"/>",
+        "text_content": null
+      },
+      "message": "Input field \"unnamed\" missing associated label",
+      "fix": "Add: <label for=\"bad-input\">Field description</label>",
+      "severity": "high",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "error",
+      "rule": "missing-lang",
+      "element": {
+        "tag": "html",
+        "attributes": {},
+        "snippet": "<html>\n<head>\n<title>Enhanced Accessibility Test Page</title>\n<!-- Missing viewport meta tag - shoul...",
+        "text_content": "Enhanced Accessibility Test Page\n\n\n\n\nEnhanced Accessibility Test\n\nClick here \nContact Us \n \nView Our"
+      },
+      "message": "HTML missing language attribute",
+      "fix": "Add lang attribute to html tag: <html lang=\"en\">",
+      "severity": "high",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "warning",
+      "rule": "link-non-descriptive",
+      "element": {
+        "tag": "a",
+        "attributes": {
+          "href": "/about"
+        },
+        "snippet": "<a href=\"/about\">Click here</a>",
+        "text_content": "Click here"
+      },
+      "message": "Link text \"Click here\" is not descriptive",
+      "fix": "Use descriptive link text that explains the destination",
+      "severity": "medium",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "warning",
+      "rule": "link-new-window",
+      "element": {
+        "tag": "a",
+        "attributes": {
+          "href": "/contact",
+          "target": "_blank"
+        },
+        "snippet": "<a href=\"/contact\" target=\"_blank\">Contact Us</a>",
+        "text_content": "Contact Us"
+      },
+      "message": "Link opens in new window without security attributes",
+      "fix": "Add rel=\"noopener noreferrer\" to prevent security issues",
+      "severity": "medium",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "error",
+      "rule": "link-empty-text",
+      "element": {
+        "tag": "a",
+        "attributes": {
+          "href": "/services"
+        },
+        "snippet": "<a href=\"/services\"></a>",
+        "text_content": null
+      },
+      "message": "Link has no text content",
+      "fix": "Add descriptive text or aria-label to the link",
+      "severity": "high",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "warning",
+      "rule": "button-generic",
+      "element": {
+        "tag": "button",
+        "attributes": {},
+        "snippet": "<button>Submit</button>",
+        "text_content": "Submit"
+      },
+      "message": "Button text \"Submit\" is too generic",
+      "fix": "Use specific text that describes the button action",
+      "severity": "medium",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "error",
+      "rule": "button-empty",
+      "element": {
+        "tag": "button",
+        "attributes": {},
+        "snippet": "<button></button>",
+        "text_content": null
+      },
+      "message": "Button has no text content or aria-label",
+      "fix": "Add text content or aria-label to describe the button action",
+      "severity": "high",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "warning",
+      "rule": "table-no-caption",
+      "element": {
+        "tag": "table",
+        "attributes": {},
+        "snippet": "<table> <!-- Should trigger table-no-caption and table-no-headers -->\n<tr>\n<td>Data 1</td>\n<td>Data ...",
+        "text_content": "Data 1\nData 2"
+      },
+      "message": "Table missing caption or accessible name",
+      "fix": "Add <caption> or aria-label to describe the table purpose",
+      "severity": "medium",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "warning",
+      "rule": "table-no-headers",
+      "element": {
+        "tag": "table",
+        "attributes": {},
+        "snippet": "<table> <!-- Should trigger table-no-caption and table-no-headers -->\n<tr>\n<td>Data 1</td>\n<td>Data ...",
+        "text_content": "Data 1\nData 2"
+      },
+      "message": "Table missing header cells",
+      "fix": "Use <th> elements for column/row headers",
+      "severity": "medium",
+      "source": "tests/test_enhanced.html"
+    },
+    {
+      "type": "warning",
+      "rule": "missing-viewport",
+      "element": null,
+      "message": "Missing viewport meta tag",
+      "fix": "Add: <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+      "severity": "medium",
+      "source": "tests/test_enhanced.html"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,19 @@
+{
+  "rules": {
+    "enabled": {
+      "images": true,
+      "headings": false,
+      "forms": false,
+      "language": true,
+      "links": false,
+      "buttons": false,
+      "tables": false,
+      "viewport": false,
+      "contrast": true
+    },
+    "severity": {
+      "image-missing-alt": "low",
+      "missing-lang": "high"
+    }
+  }
+}

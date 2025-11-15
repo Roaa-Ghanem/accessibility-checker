@@ -1,0 +1,57 @@
+<!-- tests/test_enhanced.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enhanced Accessibility Test Page</title>
+    <!-- Missing viewport meta tag - should trigger missing-viewport -->
+</head>
+<body>
+    <!-- Missing lang attribute - should trigger missing-lang -->
+    <h1>Enhanced Accessibility Test</h1>
+    
+    <!-- Links section -->
+    <a href="/about">Click here</a>  <!-- Should trigger link-non-descriptive -->
+    <a href="/contact" target="_blank">Contact Us</a>  <!-- Should trigger link-new-window -->
+    <a href="/services"></a>  <!-- Should trigger link-empty-text -->
+    <a href="/products">View Our Products</a>  <!-- This is good -->
+    
+    <!-- Buttons section -->
+    <button>Submit</button>  <!-- Should trigger button-generic -->
+    <button></button>  <!-- Should trigger button-empty -->
+    <button aria-label="Close notification">X</button>  <!-- This is good -->
+    <button>Add to Cart</button>  <!-- This is good -->
+    
+    <!-- Tables section -->
+    <table>  <!-- Should trigger table-no-caption and table-no-headers -->
+        <tr>
+            <td>Data 1</td>
+            <td>Data 2</td>
+        </tr>
+    </table>
+    
+    <table aria-label="Pricing plans">  <!-- This is good for caption -->
+        <thead>
+            <tr>
+                <th>Plan</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tr>
+            <td>Basic</td>
+            <td>$10</td>
+        </tr>
+    </table>
+    
+    <!-- Existing tests from before -->
+    <img src="image1.jpg" alt="Proper image">
+    <img src="image2.jpg"> <!-- Missing alt -->
+    <h1>First Heading</h1>
+    <h3>Skipped Heading</h3>
+    
+    <form>
+        <input type="text" id="good-input">
+        <label for="good-input">Good Label</label>
+        <input type="text" id="bad-input"> <!-- Missing label -->
+    </form>
+</body>
+</html>

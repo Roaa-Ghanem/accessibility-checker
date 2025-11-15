@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Contrast Test Page</title>
+    <style>
+        .light-text {
+            color: #f0f0f0; /* Very light gray */
+        }
+        .small-text {
+            font-size: 10px;
+            color: #888888; /* Medium gray */
+        }
+        .good-contrast {
+            color: #333333;
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+    <h1>Color Contrast Tests</h1>
+    
+    <!-- Should trigger contrast-light-text -->
+    <p style="color: #f8f8f8">This light text may have low contrast</p>
+    
+    <!-- Should trigger contrast-potential -->
+    <div style="color: blue">Text with color but no background</div>
+    
+    <!-- Should trigger contrast-small-text -->
+    <span style="font-size: 11px; color: #666">Very small text</span>
+    
+    <!-- Good examples -->
+    <p class="good-contrast">This has good contrast</p>
+    <p style="color: black; background: white">Black on white - good</p>
+    
+    <!-- Named color test -->
+    <p style="color: lightgray">Light gray named color</p>
+</body>
+</html>

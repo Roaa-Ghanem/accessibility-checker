@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/cli.py
+src/scanner.py
+src/accessibility_checker.egg-info/PKG-INFO
+src/accessibility_checker.egg-info/SOURCES.txt
+src/accessibility_checker.egg-info/dependency_links.txt
+src/accessibility_checker.egg-info/entry_points.txt
+src/accessibility_checker.egg-info/requires.txt
+src/accessibility_checker.egg-info/top_level.txt

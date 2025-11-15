@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "enabled": {
+      "images": true,
+      "headings": true,
+      "forms": true,
+      "language": true,
+      "links": true,
+      "buttons": true,
+      "tables": true,
+      "viewport": true,
+      "contrast": true
+    },
+    "severity": {
+      "image-missing-alt": "high",
+      "link-non-descriptive": "low",
+      "missing-viewport": "low"
+    }
+  },
+  "scan": {
+    "timeout": 60,
+    "user_agent": "My-Company-Accessibility-Checker/1.0"
+  },
+  "output": {
+    "default_format": "json",
+    "include_timestamp": true
+  }
+}

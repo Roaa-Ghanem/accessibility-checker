@@ -1,0 +1,2 @@
+[console_scripts]
+accessibility-checker = src.cli:main

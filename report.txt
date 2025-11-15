@@ -1,0 +1,42 @@
+
+[36m🏁 Accessibility Scan Report[0m
+[36m══════════════════════════[0m
+Target: tests/test_basic.html
+Total issues found: 5
+
+[37m📊 Summary:[0m
+  [31m🔴 High: 3[0m
+  [33m🟡 Medium: 2[0m
+  [34m🔵 Low: 0[0m
+
+[37m📋 Issues by Severity:[0m
+
+[31m🔴 HIGH SEVERITY (3)[0m
+[31m──────────────────────────────────────────────────[0m
+
+[31m1. image-missing-alt[0m
+   [37mMessage:[0m Image missing alt text
+   [37mFix:[0m Add descriptive alt text: <img alt="description of what the image shows">
+
+[31m2. input-missing-label[0m
+   [37mMessage:[0m Input field "unnamed" missing associated label
+   [37mFix:[0m Add: <label for="bad-input">Field description</label>
+
+[31m3. input-missing-label[0m
+   [37mMessage:[0m Input field "no-id" missing label and ID
+   [37mFix:[0m Add ID and label, or wrap in label tag
+
+[33m🟡 MEDIUM SEVERITY (2)[0m
+[33m──────────────────────────────────────────────────[0m
+
+[33m1. image-empty-alt[0m
+   [37mMessage:[0m Image has empty alt text but is not marked as decorative
+   [37mFix:[0m Add role="presentation" if decorative, or add descriptive alt text
+
+[33m2. heading-skip[0m
+   [37mMessage:[0m Heading jump from h1 to h3
+   [37mFix:[0m Maintain proper heading hierarchy without skipping levels
+
+[32m💡 Recommendations:[0m
+  • Fix 3 high severity issues first
+  • Address 2 medium priority issues

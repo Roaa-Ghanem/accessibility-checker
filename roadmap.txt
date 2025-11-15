@@ -1,0 +1,34 @@
+8. "API Contract Testing" Tool
+Idea: Ensure frontend and backend API contracts stay in sync.
+
+How it works:
+
+Extract TypeScript interfaces from frontend code
+
+Compare with backend API schemas (OpenAPI, GraphQL)
+
+Detect breaking changes before they cause bugs
+
+Generate compatibility reports
+
+Tech Stack: TypeScript compiler API, OpenAPI parsing, diff algorithms
+Learning Value: API design, type systems, full-stack development
+Timeline: 2 weeks
+
+AI Test Case Generator
+Why: Hot topic, combines traditional CS with modern AI
+
+Scope: Can start simple and expand
+
+Portfolio Impact: High - shows you're working with cutting-edge tech
+
+Learning: AST parsing, AI APIs, test design principles
+
+🥈 Performance Regression Detector
+Why: Solves a real business problem, great for DevOps understanding
+
+Scope: Well-defined, clear MVP
+
+Portfolio Impact: Shows you understand the full development lifecycle
+
+Learning: CI/CD, performance metrics, automation
